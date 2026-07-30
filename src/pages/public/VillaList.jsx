@@ -73,7 +73,7 @@ export default function VillaList() {
   return (
     <div className="container" style={{ padding: '56px 24px' }}>
       <span className="eyebrow">Semua Alternatif</span>
-      <h1 style={{ marginTop: 8, marginBottom: 24 }}>Daftar Villa di Kawasan Puncak</h1>
+      <h1 style={{ marginTop: 8, marginBottom: 24 }}>Daftar Villa di Kawasan Bogor</h1>
 
       <div className="card" style={{ padding: 20, marginBottom: 24 }}>
         <div className="filter-grid">
