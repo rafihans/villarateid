@@ -29,7 +29,7 @@ export default function Navbar() {
             <path d="M4 28 L14 12 L20 20 L26 10 L36 28 Z" stroke="var(--color-clay)" strokeWidth="1.2" fill="none" transform="translate(0,3)" opacity="0.6" />
           </svg>
           <span style={{ fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: '1.2rem', color: 'var(--color-pine-dark)' }}>
-            VillaRate<span style={{ color: 'var(--color-clay)' }}>.id</span>
+            VillaRateBogor<span style={{ color: 'var(--color-clay)' }}>.id</span>
           </span>
         </NavLink>
 
