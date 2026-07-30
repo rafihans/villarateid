@@ -26,7 +26,7 @@ export default function Footer() {
         display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10,
         padding: '16px', fontSize: '0.78rem', color: '#7E9384',
       }}>
-        <span>© {new Date().getFullYear()} VillaRate.id.</span>
+        <span>© {new Date().getFullYear()} VillaRateBogor.id.</span>
         <Link to="/admin/login" aria-label="Admin" style={{ color: '#4E5F55', fontSize: '0.7rem' }}>·</Link>
       </div>
     </footer>
