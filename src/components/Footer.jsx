@@ -6,7 +6,7 @@ export default function Footer() {
     <footer style={{ background: 'var(--color-pine-dark)', color: '#DCE5DC', marginTop: 80 }}>
       <div className="container" style={{ padding: '52px 24px', display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 32 }}>
         <div style={{ maxWidth: 360 }}>
-          <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.15rem', color: '#fff', marginBottom: 10 }}>VillaRate.id</div>
+          <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.15rem', color: '#fff', marginBottom: 10 }}>VillaRateBogor.id</div>
           <p style={{ color: '#A9BBAE', fontSize: '0.9rem' }}>
             Kami membantu Anda menemukan villa yang paling sesuai kebutuhan di
             kawasan Daerah, Bogor dibandingkan secara objektif berdasarkan
